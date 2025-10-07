@@ -1,0 +1,60 @@
+{
+  "orders": [
+    {
+      "id": 1,
+      "service": "python",
+      "title": "بايثون & أوتوميشن",
+      "name": "مازن محمد احمد",
+      "email": "mazenmohamed345123@gmail.com",
+      "details": "موقع حييو",
+      "time": "10/5/2025, 9:53:09 PM",
+      "replies": [
+        {
+          "sender": "admin",
+          "text": "تمام",
+          "time": "10/5/2025, 9:53:32 PM"
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "service": "app",
+      "title": "تطوير تطبيقات موبايل",
+      "name": "مازن ",
+      "email": "mazenmohamed345123@gmail.com",
+      "details": "مازن ",
+      "time": "10/5/2025, 10:04:34 PM",
+      "replies": []
+    },
+    {
+      "id": 3,
+      "service": "web",
+      "title": "تصميم مواقع ويب",
+      "name": "مازن ",
+      "email": "mazenmohamed345123@gmail.com",
+      "details": "jchh",
+      "time": "10/6/2025, 12:02:27 AM",
+      "replies": []
+    },
+    {
+      "id": 4,
+      "service": "python",
+      "title": "بايثون & أوتوميشن",
+      "name": "حمزه محمد",
+      "email": "mazenmohamed345123@gmail.com",
+      "details": "عايز لعبه تجمع العاب الشارع في لعبه واحده",
+      "time": "10/6/2025, 8:07:38 PM",
+      "replies": []
+    }
+  ],
+  "messages": [
+    {
+      "id": 1,
+      "name": "مازن",
+      "email": "mazenmohamed345123@gmail.com",
+      "message": "مازن محمد شكرا",
+      "time": "10/5/2025, 10:28:06 PM",
+      "replies": []
+    }
+  ]
+}
